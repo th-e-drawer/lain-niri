@@ -1,10 +1,4 @@
-/*******************************************************************************
- * ROFI Color theme
- * Theme designed to show off moving, packing of widgets, icons and more.
- * User: DaveDavenport
- * Copyright: DaveDavenport
- ********************************************************************************/
-* {
+{
     selected-normal-foreground:  rgba ( 247, 242, 242, 100 % );
     foreground:                  rgba ( 247, 242, 242, 100 % );
     normal-foreground:           @foreground;
